@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    # settings.json and the service account key live here
+    volumes:
+      - ./data:/bot/data

@@ -1,0 +1,12 @@
+.env
+.venv
+.git
+.github
+.idea
+.pytest_cache
+.ruff_cache
+tests
+__pycache__
+data
+*.json
+token.pickle

@@ -1,0 +1,36 @@
+[project]
+name = "paint-bot"
+version = "2.0.0"
+description = "Telegram bot for taking orders: writes them to Google Sheets and posts them to a group"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.22.0",
+    "gspread>=6.2.0",
+    "gspread-asyncio>=2.0.0",
+    "google-auth>=2.40.0",
+    "python-dotenv>=1.1.0",
+    "tzdata>=2025.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+    "pytest-asyncio>=1.1.0",
+    "ruff>=0.12.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
