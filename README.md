@@ -1,5 +1,7 @@
 # paint-bot
 
+![paint-bot](docs/preview.png)
+
 **English** | [Русский](README.ru.md)
 
 A Telegram bot for taking orders in a small shop. Staff enter an order step by step: date, customer, phone, product, quantity, colour and a photo. The bot adds a row to a Google Sheet and posts the order card to a work group, where staff mark it as paid or unpaid.
@@ -12,6 +14,16 @@ Built with aiogram 3 and gspread (Google service account).
 - **Google Sheets:** the date, product, quantity and colour go to the spreadsheet. The customer's name and phone stay in Telegram. The spreadsheet and the sheet are picked from the bot; the bot checks access before saving them and adds a header row to an empty sheet.
 - **Work group:** each order is posted as a photo with the details and a payment status button (🔴 unpaid / 🟢 paid). Only staff can change the status.
 - **Access:** the owner (`OWNER_ID`) adds and removes staff from the bot. Anyone else gets a reply with their Telegram ID to pass on to the owner.
+
+## Screenshots
+
+| Menu | Order form | Preview |
+|:-:|:-:|:-:|
+| <img src="docs/screenshots/menu.png" width="260"> | <img src="docs/screenshots/form.png" width="260"> | <img src="docs/screenshots/order.png" width="260"> |
+
+| Card in the group | Payment status | Spreadsheet settings |
+|:-:|:-:|:-:|
+| <img src="docs/screenshots/group.png" width="260"> | <img src="docs/screenshots/status.png" width="260"> | <img src="docs/screenshots/table.png" width="260"> |
 
 ## Setup
 
